@@ -3,6 +3,7 @@ title: mxipr 的介绍
 published: 2026-10-28
 description: 抗抑郁物质
 category: 化工原料
+tags: [介绍]
 licenseName: "CC BY-NC-SA 4.0"
 author: 烩饭
 draft: false
